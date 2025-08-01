@@ -31,10 +31,13 @@ while(True):
            if resultado == 'Si'.lower():
                  break
       elif opcion == 1:
-            persona1 = Usuario('0',"juan123", "@POPO")
-            persona2 = Usuario("1", "Lucas89","LiLpOp@123")
-            Base_De_Datos = DatosUsu()
-            Base_De_Datos.guardarUsuario(persona2)
+            id_usuario = input("Ingrese un ID para el usuario: ")
+            username = input("Ingrese un nombre de usuario: ")
+            password = input("Ingrese una contraseña: ")
+            nuevo_usuario = Usuario(id_usuario, username, password)
+            base_datos = DatosUsu()
+            base_datos.guardarUsuario(nuevo_usuario)
+            print("Usuario registrado exitosamente.")
             
             
             
